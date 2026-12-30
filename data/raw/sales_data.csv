@@ -1,0 +1,12 @@
+
+order_id,customer_id,customer_name,product,category,quantity,unit_price,order_date
+101,C001,Rahul,Laptop,Electronics,1,55000,2026-01-01
+102,C002,Priya,Mouse,Accessories,2,500,2026-01-02
+103,C003,Amit,Keyboard,Accessories,1,1200,2026-01-03
+104,C004,Neha,Mobile,Electronics,1,25000,2026-01-04
+105,C005,Ravi,Monitor,Electronics,2,10000,2026-01-05
+106,C006,Anu,Headphones,Accessories,3,1500,2026-01-06
+107,C007,Arjun,Tablet,Electronics,1,18000,2026-01-07
+108,C008,Sneha,Mouse,Accessories,2,500,2026-01-08
+109,C009,Kiran,Printer,Electronics,1,8000,2026-01-09
+110,C010,Meena,Keyboard,Accessories,2,1200,2026-01-10
